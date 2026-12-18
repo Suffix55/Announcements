@@ -1,6 +1,3 @@
-cd "C:\Users\saefg\IdeaProjects\ChristmasAnnouncements"
-
-@"
 # Announcements
 
 A lightweight server announcement plugin for Paper and Bukkit-compatible Minecraft servers.
