@@ -1,0 +1,12 @@
+name: Announcements
+version: 1.0.2
+main: com.suffix.christmas.Announcements
+api-version: '1.20'
+author: Suffix
+description: Announcements Plugin
+
+commands:
+  announce:
+    aliases: [annc]
+    description: Send an announcement
+    usage: /announce <message>
